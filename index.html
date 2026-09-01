@@ -2,303 +2,322 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Anantha Ram G S | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="style.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Anantha Ram G S, a final-year B.Tech Computer Science and Engineering student focused on AI/ML engineering, data science, backend engineering, and intelligent product development." />
+    <meta name="author" content="Anantha Ram G S" />
+    <meta property="og:title" content="Anantha Ram G S | AI, Data and Backend Portfolio" />
+    <meta property="og:description" content="Final-year Computer Science student building intelligent products with AI/ML, analytics, and backend systems." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://AnanthaRam-GS.github.io/" />
+    <meta property="og:image" content="https://AnanthaRam-GS.github.io/assets/social-preview.svg" />
+    <meta property="og:image:alt" content="Anantha Ram G S portfolio preview with AI, data, and backend focus areas." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anantha Ram G S | AI/ML, Data and Backend Portfolio" />
+    <meta name="twitter:description" content="Final-year Computer Science and Engineering student building AI-assisted products, analytics pipelines, and backend services." />
+    <meta name="twitter:image" content="https://AnanthaRam-GS.github.io/assets/social-preview.svg" />
+    <link rel="canonical" href="https://AnanthaRam-GS.github.io/" />
+    <title>Anantha Ram G S | AI, Data and Backend Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#030711" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f4f8fb" media="(prefers-color-scheme: light)" />
+    <script>
+        (function () {
+            var key = "portfolio-theme";
+            var saved = window.localStorage.getItem(key);
+            var preferred = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.dataset.theme = saved || preferred;
+        }());
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Anantha Ram G S",
+            "email": "mailto:anantharam0504@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Coimbatore",
+                "addressCountry": "IN"
+            },
+            "url": "https://AnanthaRam-GS.github.io/",
+            "sameAs": [
+                "https://github.com/AnanthaRam-GS",
+                "https://linkedin.com/in/anantharam-g-s"
+            ],
+            "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Amrita Vishwa Vidyapeetham"
+            },
+            "knowsAbout": [
+                "Artificial Intelligence",
+                "Machine Learning",
+                "Data Science",
+                "Backend Engineering",
+                "Software Engineering"
+            ]
+        }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true" data-scroll-progress></div>
 
-<header class="navbar">
-    <div class="logo-wrap">
-        <div class="logo-dot"></div>
-        <div>
-            <p class="eyebrow">Portfolio</p>
-            <h1 class="logo">Anantha Ram</h1>
-        </div>
-    </div>
-    <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#info">Highlights</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <div class="navbar-right">
-        <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
-            <span class="theme-icon">🌙</span>
-        </button>
-        <a class="btn ghost" href="#contact">Let's talk</a>
-    </div>
-</header>
+    <header class="site-header" data-site-header>
+        <a class="brand" href="#hero" aria-label="Anantha Ram G S home">
+            <span class="brand__mark" aria-hidden="true">AR</span>
+            <span class="brand__text">
+                <span>Anantha Ram G S</span>
+                <span>AI / ML / Data / Backend</span>
+            </span>
+        </a>
 
-<main>
-    <section class="hero">
-        <div class="hero__content">
-            <p class="eyebrow">Coimbatore, India</p>
-            <h2>Anantha Ram G S</h2>
-            <p class="lede">Computer Science student skilled in AI, data science, and backend development. I build intelligent systems, scalable APIs, and data pipelines that solve real-world problems.</p>
-            <div class="hero__actions">
-                <a href="#projects" class="btn">View projects</a>
-                <a href="https://drive.google.com/file/d/1E3TJtT1zR6tn7Aeup83KMiopFpuz9gWG/view?usp=sharing" class="btn ghost">View resume</a>
-                <a href="https://linkedin.com/in/anantha-ram-gs" class="icon-link">LinkedIn →</a>
-                <a href="https://github.com/AnanthaRam-GS" class="icon-link">GitHub →</a>
-            </div>
-            <div class="hero__stats">
-                <div>
-                    <span class="stat-number">7.34/10</span>
-                    <p class="stat-label">CGPA (current)</p>
-                </div>
-                <div>
-                    <span class="stat-number">2027</span>
-                    <p class="stat-label">Expected graduation</p>
-                </div>
-                <div>
-                    <span class="stat-number">2+</span>
-                    <p class="stat-label">Major projects</p>
-                </div>
-            </div>
-        </div>
-        <div class="hero__badge card">
-            <p class="eyebrow">What I do</p>
-            <ul>
-                <li>Build scalable backend systems and APIs that power real applications.</li>
-                <li>Extract patterns from data and train AI models that make smart predictions.</li>
-                <li>Create data pipelines and intelligent systems that turn information into impact.</li>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu" data-nav-toggle>
+                <span class="sr-only">Toggle navigation</span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <ul class="site-nav__list" id="primary-menu" data-nav-list>
+                <li><a href="#about"><span>01</span>About</a></li>
+                <li><a href="#focus"><span>02</span>Capabilities</a></li>
+                <li><a href="#experience"><span>03</span>Experience</a></li>
+                <li><a href="#featured-projects"><span>04</span>Selected Work</a></li>
+                <li><a href="#project-archive"><span>05</span>Archive</a></li>
+                <li><a href="#research"><span>06</span>Research</a></li>
+                <li><a href="#contact"><span>07</span>Contact</a></li>
             </ul>
-        </div>
-    </section>
+        </nav>
 
-    <section id="about" class="section">
-        <div class="section__header">
-            <h3>About</h3>
-            <p>Studying Computer Science at Amrita Vishwa Vidyapeetham, graduating in Aug 2027.</p>
-        </div>
-        <div class="card grid about-grid">
-            <p>
-                I'm passionate about building intelligent systems from end to end. From designing robust backends with clean APIs, to training AI models on quality data, to creating pipelines that keep everything running smoothly. I love the challenge of turning complex ideas into reliable, working software that makes a real difference.
-            </p>
-            <div class="chip-list">
-                <span class="chip">Machine Learning</span>
-                <span class="chip">Backend APIs</span>
-                <span class="chip">Data Analysis</span>
-            </div>
-        </div>
-    </section>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
+            <span data-theme-label>Dark</span>
+        </button>
+    </header>
 
-    <section id="skills" class="section">
-        <div class="section__header">
-            <h3>Skills</h3>
-            <p>Tools that help me ship: from research notebooks to production APIs.</p>
-        </div>
-        <div class="grid skill-grid">
-            <div class="card">
-                <p class="eyebrow">Languages</p>
-                <div class="chip-list">
-                    <span class="chip">Python</span>
-                    <span class="chip">Java</span>
-                    <span class="chip">JavaScript</span>
+    <main id="main-content">
+        <section class="hero section-shell" id="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <p class="section-kicker">Final-year B.Tech CSE · Amrita Vishwa Vidyapeetham · CGPA 7.41</p>
+                <h1 id="hero-title" data-glitch="Anantha Ram G S">Anantha Ram G S</h1>
+                <p class="role-rotator" aria-label="Professional role labels">
+                    <span data-role-label>AI/ML Builder</span>
+                </p>
+                <p class="hero__summary">Final-year Computer Science and Engineering student building AI-assisted products, analytics pipelines, backend services, and intelligent software systems.</p>
+                <div class="hero__actions" aria-label="Primary actions">
+                    <a class="button" href="#featured-projects">Projects</a>
+                    <a class="button button--ghost" href="AnanthaRamGS_Resume.pdf">Resume</a>
+                    <a class="button button--ghost" href="https://github.com/AnanthaRam-GS" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="button button--ghost" href="https://linkedin.com/in/anantharam-g-s" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
-            <div class="card">
-                <p class="eyebrow">ML / AI</p>
-                <div class="chip-list">
-                    <span class="chip">PyTorch</span>
-                    <span class="chip">TensorFlow</span>
-                    <span class="chip">Scikit-Learn</span>
-                    <span class="chip">OpenCV</span>
-                </div>
-            </div>
-            <div class="card">
-                <p class="eyebrow">Data</p>
-                <div class="chip-list">
-                    <span class="chip">Pandas</span>
-                    <span class="chip">NumPy</span>
-                    <span class="chip">Tableau</span>
-                    <span class="chip">Matplotlib</span>
-                </div>
-            </div>
-            <div class="card">
-                <p class="eyebrow">Backend</p>
-                <div class="chip-list">
-                    <span class="chip">Node.js</span>
-                    <span class="chip">Spring Boot</span>
-                </div>
-            </div>
-            <div class="card">
-                <p class="eyebrow">Databases</p>
-                <div class="chip-list">
-                    <span class="chip">MongoDB</span>
-                    <span class="chip">MySQL</span>
-                </div>
-            </div>
-            <div class="card">
-                <p class="eyebrow">Tools</p>
-                <div class="chip-list">
-                    <span class="chip">Git</span>
-                    <span class="chip">GitHub</span>
-                    <span class="chip">VS Code</span>
-                    <span class="chip">Postman</span>
-                    <span class="chip">Firebase</span>
-                </div>
-            </div>
-        </div>
-    </section>
+            <aside class="signal-panel" aria-label="Portfolio signal">
+                <p class="signal-panel__label">system.status</p>
+                <p class="terminal-line"><span>$</span> scan_profile --focus intelligent-products</p>
+                <dl class="signal-list">
+                    <div>
+                        <dt>Role</dt>
+                        <dd>Computer Science Student</dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Coimbatore, India</dd>
+                    </div>
+                    <div>
+                        <dt>Mode</dt>
+                        <dd>AI/ML · Data · Backend</dd>
+                    </div>
+                </dl>
+            </aside>
+        </section>
 
-    <section id="projects" class="section">
-        <div class="section__header">
-            <h3>Projects</h3>
-        </div>
-        <div class="grid project-grid">
-            <article class="card project">
-                <div class="project__top">
-                   
-                    <span class="pill">Python</span><span class="pill">Pandas</span><span class="pill">Tableau</span>
+        <noscript>
+            <section class="section-shell no-js" aria-labelledby="no-js-title">
+                <div class="section-heading">
+                    <p class="section-kicker">Static Snapshot</p>
+                    <h2 id="no-js-title">Portfolio Content</h2>
                 </div>
-                <h4>Education Readiness & Equity Dashboard</h4>
-                <ul class="clean-list">
-                    <li>Collected and organized real education data to spot patterns across different regions.</li>
-                    <li>Created visual dashboards so policymakers can easily see where schools need more support.</li>
-                </ul>
-                <div class="project__footer">
-                    <span>Nov 2025 • Python, Pandas, Tableau</span>
-                    <a class="icon-link" href="https://github.com/AnanthaRam-GS/Datathon-IndianGov_Education_Dataset_Analysis">GitHub repo →</a>
+                <div class="card-grid">
+                    <article class="content-card">
+                        <h3>Focus</h3>
+                        <p class="content-card__summary">AI/ML engineering, data analysis/data science, backend engineering, and intelligent product development.</p>
+                    </article>
+                    <article class="content-card">
+                        <h3>Featured Projects</h3>
+                        <p class="content-card__summary">OpportunIQ, Mule Account Detection, ResumeAI, and MediBot Orchestrator.</p>
+                    </article>
+                    <article class="content-card">
+                        <h3>Contact</h3>
+                        <p class="content-card__summary">Email: anantharam0504@gmail.com · GitHub: AnanthaRam-GS · LinkedIn: anantharam-g-s</p>
+                    </article>
                 </div>
-            </article>
+            </section>
+        </noscript>
 
-            <article class="card project">
-                <div class="project__top">
-
-                    <span class="pill">Python</span><span class="pill">Streamlit</span>
-                </div>
-                <h4>Road Safety Cost Estimator</h4>
-                <ul class="clean-list">
-                    <li>Built a tool that automatically calculates what materials and money are needed to fix unsafe roads.</li>
-                    <li>Used AI to understand messy handwritten notes and turn them into organized data.</li>
-                    <li>Created something that saves hours of manual work and generates instant reports.</li>
-                </ul>
-                <div class="project__footer">
-                    <span>Nov 2025 • Python, Streamlit, Pandas</span>
-                    <a class="icon-link" href="https://github.com/AnanthaRam-GS/Road_Safety_CostEstimator">GitHub repo →</a>
-                </div>
-            </article>
-
-            <article class="card project">
-                <div class="project__top">
-                    <span class="pill">Python</span><span class="pill">OpenCV</span>
-                </div>
-                <h4>MediBot Orchestrator</h4>
-                <ul class="clean-list">
-                    <li>Helped build a Humanoid robot for hospitals that uses AI to recognize patients and help manage their visits.</li>
-                    <li>Set up Facial Recognition system using MTCNN and OpenCV so the system can safely identify the patients.</li>
-                </ul>
-                <div class="project__footer">
-                    <span>Oct 2025 • Python, OpenCV</span>
-                    <a class="icon-link" href="https://github.com/AnanthaRam-GS/MediBot-Orchestrator">GitHub repo →</a>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section id="publications" class="section">
-        <div class="section__header">
-            <h3>Research</h3>
-        </div>
-        <div class="card research">
-            <div>
-                <p class="eyebrow">SoCTA 2025, NIT Jalandhar, Punjab</p>
-                <h4>Comparative Analysis of Carbon Footprint Predictions for Electronic Product Categories Using Random Forest, Federated Learning, and Contrastive Learning Models</h4>
-                <p>Compared multiple machine learning approaches including Random Forest and advanced learning techniques to accurately predict carbon emissions for electronic products across categories.</p>
+        <section class="section-shell" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>01</span> / About</p>
+                <h2 id="about-title">Technical Profile</h2>
             </div>
-            <div class="pill">2025</div>
-        </div>
-    </section>
-
-    <section id="experience" class="section">
-        <div class="section__header">
-            <h3>Experience</h3>
-        </div>
-        <div class="timeline">
-            <div class="card timeline__item">
-                <div class="pill">Product Internship</div>
-                <h4>KVT Exports</h4>
-                <p>Working on the backend of an e-commerce platform.</p>
-                <p class="eyebrow">Dec 2025 - Current</p>
+            <div class="content-grid content-grid--wide">
+                <p>Anantha Ram G S is a final-year B.Tech Computer Science and Engineering student at Amrita Vishwa Vidyapeetham, graduating in June 2027 with a latest CGPA of 7.41.</p>
+                <p>His portfolio is positioned for AI/ML engineering, data analyst/data scientist, backend engineering, and intelligent product-development roles.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="info" class="section">
-        <div class="section__header">
-            <h3>Highlights</h3>
-            <p>Awards, leadership, certifications, and soft skills that guide my work.</p>
-        </div>
-        <div class="grid">
-            <div class="card">
-                <p class="eyebrow">Awards / Hacks</p>
-                <ul class="clean-list">
-                    <li>State-Level Finalist – Viksit Bharat 2025</li>
-                    <li>Finalist – LogiTHON ’25 (IITB)</li>
-                </ul>
+        <section class="section-shell" id="focus" aria-labelledby="focus-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>02</span> / Capabilities</p>
+                <h2 id="focus-title">Where The Work Converges</h2>
             </div>
-            <div class="card">
-                <p class="eyebrow">Leadership</p>
-                <ul class="clean-list">
-                    <li>Student Council Member & House Captain (2022–23)</li>
-                    <li>Led house to championship; organized school events</li>
-                </ul>
+            <div class="card-grid" data-focus-list data-hydrate>
+                <article class="content-card">
+                    <h3>AI/ML Engineering</h3>
+                    <p class="content-card__summary">Applied ML systems, embeddings, AI agents, computer vision, and LLM integrations.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Data Analytics & Data Science</h3>
+                    <p class="content-card__summary">Structured data workflows, feature engineering, model evaluation, and analytics for decision support.</p>
+                </article>
+                <article class="content-card">
+                    <h3>Backend Engineering</h3>
+                    <p class="content-card__summary">API-first systems, authentication flows, database-backed services, and product infrastructure.</p>
+                </article>
             </div>
-            <div class="card">
-                <p class="eyebrow">Certifications</p>
-                <ul class="clean-list">
-                    <li>Full Stack Development</li>
-                </ul>
+        </section>
+
+        <section class="section-shell" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>02A</span> / Skills</p>
+                <h2 id="skills-title">Technical Toolkit</h2>
             </div>
-            <div class="card">
-                <p class="eyebrow">Soft Skills</p>
-                <ul class="clean-list">
-                    <li>Communication, Critical Thinking</li>
-                    <li>Adaptability, Team Collaboration</li>
-                </ul>
+            <div class="card-grid" data-skills-list data-hydrate>
+                <article class="content-card">
+                    <h3>Core Stack</h3>
+                    <p class="content-card__summary">Python, SQL, JavaScript, TypeScript, FastAPI, Fastify, Express.js, PostgreSQL, Pandas, Scikit-Learn, PyTorch, OpenCV, Docker, and AWS S3.</p>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="domains" class="section">
-        <div class="section__header">
-            <h3>Domains of Interest</h3>
-            <p>Areas where I focus my learning and projects.</p>
-        </div>
-        <div class="chip-list">
-            <span class="chip">Data Science</span>
-            <span class="chip">Machine Learning</span>
-            <span class="chip">Database Management Systems</span>
-           
-        </div>
-    </section>
+        <section class="section-shell" id="experience" aria-labelledby="experience-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>03</span> / Experience</p>
+                <h2 id="experience-title">Applied Work</h2>
+            </div>
+            <div class="timeline" data-experience-list data-hydrate>
+                <article class="timeline__item content-card">
+                    <p class="content-card__eyebrow">Dec 2025 - Jun 2026</p>
+                    <h3>Backend & AI Engineer Intern</h3>
+                    <p class="content-card__summary">KVT Exports - AI-Assisted E-Commerce Platform</p>
+                </article>
+            </div>
+        </section>
 
-    <section id="contact" class="section contact">
-        <div class="contact__copy">
-            <h3>Let’s build something reliable together</h3>
-            <p>Open to internships, research collaborations, and data-heavy backend projects.</p>
-            <p class="eyebrow">Coimbatore, India • +91 9487100588 • anantharam0504@gmail.com</p>
-        </div>
-        <div class="contact__actions">
-            <a href="mailto:anantharam0504@gmail.com" class="btn">Email me</a>
-            <a href="https://linkedin.com/in/anantha-ram-gs" class="icon-link">LinkedIn →</a>
-            <a href="https://github.com/AnanthaRam-GS" class="icon-link">GitHub →</a>
-        </div>
-    </section>
-</main>
+        <section class="section-shell" id="featured-projects" aria-labelledby="featured-projects-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>04</span> / Selected Work</p>
+                <h2 id="featured-projects-title">Selected Builds</h2>
+            </div>
+            <div class="project-grid" data-featured-projects data-hydrate>
+                <article class="project-card">
+                    <h3>OpportunIQ</h3>
+                    <p class="content-card__summary">Agentic AI career intelligence and opportunity discovery platform.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Mule Account Detection</h3>
+                    <p class="content-card__summary">AML fraud-prevention and financial-risk analytics pipeline.</p>
+                </article>
+                <article class="project-card">
+                    <h3>ResumeAI</h3>
+                    <p class="content-card__summary">Backend-first AI resume and cover-letter generation platform.</p>
+                </article>
+                <article class="project-card">
+                    <h3>MediBot Orchestrator</h3>
+                    <p class="content-card__summary">Facial-recognition module for AI healthcare automation.</p>
+                </article>
+            </div>
+        </section>
 
-<footer class="footer">
-    <p>© 2026 Anantha Ram G S — Built with care and curiosity.</p>
-</footer>
+        <section class="section-shell" id="project-archive" aria-labelledby="project-archive-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>05</span> / Complete Project Archive</p>
+                <h2 id="project-archive-title">All Listed Work</h2>
+            </div>
+            <div class="archive-controls">
+                <label class="search-control">
+                    <span>Search archive</span>
+                    <input type="search" placeholder="Search projects, stack, or domain" autocomplete="off" data-project-search />
+                </label>
+                <div class="filter-bar" aria-label="Filter projects by domain" data-project-filters></div>
+            </div>
+            <div class="archive-table-wrap">
+                <table class="archive-table">
+                    <caption>Portfolio project archive</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Project</th>
+                            <th scope="col">Domain</th>
+                            <th scope="col">Period</th>
+                            <th scope="col">Stack</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Link</th>
+                        </tr>
+                    </thead>
+                    <tbody data-project-archive></tbody>
+                </table>
+            </div>
+        </section>
 
-<script src="script.js"></script>
+        <section class="section-shell" id="research" aria-labelledby="research-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>06</span> / Research</p>
+                <h2 id="research-title">Publication Track</h2>
+            </div>
+            <div class="card-grid card-grid--single" data-research-list></div>
+        </section>
+
+        <section class="section-shell" id="achievements" aria-labelledby="achievements-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>07</span> / Achievements & Hackathons</p>
+                <h2 id="achievements-title">Recognition</h2>
+            </div>
+            <div class="card-grid" data-achievements-list></div>
+        </section>
+
+        <section class="section-shell" id="certifications" aria-labelledby="certifications-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>08</span> / Certifications</p>
+                <h2 id="certifications-title">Continued Learning</h2>
+            </div>
+            <div class="card-grid" data-certifications-list></div>
+        </section>
+
+        <section class="section-shell" id="education" aria-labelledby="education-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>09</span> / Education</p>
+                <h2 id="education-title">Academic Base</h2>
+            </div>
+            <div class="card-grid card-grid--single" data-education-list></div>
+        </section>
+
+        <section class="section-shell contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="section-heading">
+                <p class="section-kicker"><span>10</span> / Contact</p>
+                <h2 id="contact-title">Start A Conversation</h2>
+            </div>
+            <div class="contact-grid" data-contact-list></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span data-current-year></span> Anantha Ram G S. Built for GitHub Pages with vanilla HTML, CSS, and JavaScript.</p>
+        <a href="#hero">Back to top</a>
+    </footer>
+
+    <script src="data/portfolio-data.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AR monogram">
+  <rect width="64" height="64" rx="8" fill="#05070b"/>
+  <path d="M13 47 27 15h6l14 32h-8l-3-8H24l-3 8h-8Zm14-15h7l-3.5-9-3.5 9Z" fill="#67f7e1"/>
+  <path d="M42 17h7v30h-7z" fill="#f854d4"/>
+</svg>
