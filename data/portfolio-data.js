@@ -47,11 +47,15 @@ window.portfolioData = {
         },
         {
             group: "Backend & Databases",
-            items: ["FastAPI", "Fastify", "Express.js", "RESTful APIs", "PostgreSQL", "MySQL", "MongoDB", "SQLite"]
+            items: ["FastAPI", "Fastify", "Node.js", "Express.js", "RESTful APIs", "PostgreSQL", "MySQL", "MongoDB", "SQLite", "Prisma ORM"]
+        },
+        {
+            group: "Software Engineering",
+            items: ["Modular Architecture", "RBAC", "API Testing", "Debugging", "Validation", "Error Handling"]
         },
         {
             group: "Tools & Platforms",
-            items: ["Git", "GitHub", "Docker", "AWS S3", "Jupyter Notebook", "Postman"]
+            items: ["Git", "GitHub", "Docker", "AWS S3", "Supabase", "Jupyter Notebook", "Postman"]
         }
     ],
     experience: [
@@ -62,7 +66,8 @@ window.portfolioData = {
             summary: "Developed backend services and contributed to AI-powered product features for an e-commerce platform.",
             details: [
                 "Built Node.js, Express.js, PostgreSQL, and Prisma ORM services for authentication, product, cart, order, checkout, and payment workflows.",
-                "Contributed backend development and integration work for a machine-learning-based recommendation system."
+                "Implemented transaction-safe order processing, role-based access control, validation, and error handling.",
+                "Contributed backend integration work for a machine-learning-based recommendation system."
             ],
             link: ""
         }
@@ -116,20 +121,63 @@ window.portfolioData = {
             category: "Backend",
             problem: "Job applicants need AI-assisted resume generation, ATS analysis, parsing, cover-letter creation, and career-guidance workflows in one backend-first system.",
             contribution: "Developed a backend-first AI platform supporting resume generation, ATS analysis, document parsing, cover-letter creation, and career-guidance workflows.",
-            architecture: "TypeScript and Fastify service architecture with PostgreSQL, Docker, AWS S3, Groq, and Google Gemini integrations.",
+            architecture: "TypeScript and Fastify service architecture with authentication, modular REST APIs, PostgreSQL, Docker, AWS S3, Groq, and Google Gemini integrations.",
             period: "Resume-listed",
             stack: ["TypeScript", "Fastify", "PostgreSQL", "Docker", "AWS S3", "Groq", "Google Gemini"],
             outcome: "Resume-verified project with a linked backend repository; no live deployment link provided in the source.",
             highlights: [
                 "Designed scalable backend services for document-driven AI assistance.",
                 "Integrated Groq and Google Gemini for profile analysis and generated assistance.",
-                "Used PostgreSQL and AWS S3 for structured data and document storage workflows."
+                "Used PostgreSQL and AWS S3 for structured data and document storage workflows.",
+                "Built AI layers for profile analysis and gap identification."
             ],
             status: "Completed / resume-listed",
             featured: true,
             repo: "https://github.com/AnanthaRam-GS/resumeAI-backend",
             demo: "",
             details: "Project details are summarized from the latest resume; live deployment and API documentation links were not provided in the source."
+        },
+        {
+            title: "PRISM",
+            subtitle: "Unified API Testing, Distributed Tracing and Performance Analytics Platform",
+            category: "Backend",
+            problem: "API teams need a unified interface for request management, proxy execution, trace propagation, and performance analytics.",
+            contribution: "Contributed to a distributed API observability platform using a control-plane and data-plane architecture.",
+            architecture: "TypeScript and Next.js application with Prisma, PostgreSQL, Docker, authentication, API collections, execution records, trace propagation, and analytics workflows.",
+            period: "Resume-listed",
+            stack: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Docker", "API Testing", "Distributed Tracing"],
+            outcome: "Secondary-resume-verified project with a linked GitHub repository; no quantitative performance outcome provided in the source.",
+            highlights: [
+                "Worked on request-management and proxy-execution workflows.",
+                "Developed components for API collections, execution records, authentication, tracing, and analytics.",
+                "Used a control-plane and data-plane structure for API observability concerns."
+            ],
+            status: "Completed / secondary-resume-listed",
+            featured: true,
+            repo: "https://github.com/AnanthaRam-GS/prism",
+            demo: "",
+            details: "Project details are summarized from the secondary resume; live demo and performance benchmarks were not provided in the source."
+        },
+        {
+            title: "Secure Leave and Outpass Management System",
+            subtitle: "Role-Based Campus Workflow Application",
+            category: "Full Stack",
+            problem: "Campus leave and outpass workflows require auditable approval flows across administrators, faculty, wardens, and security personnel.",
+            contribution: "Developed a role-based web application to manage leave and outpass workflows with secure verification and approval-state handling.",
+            architecture: "React.js frontend with Node.js, Express.js, MySQL, OTP authentication, JWT sessions, RBAC, approval-state management, QR verification, and cryptographic mechanisms.",
+            period: "Resume-listed",
+            stack: ["React.js", "Node.js", "Express.js", "MySQL", "OTP Authentication", "JWT", "RBAC", "QR Verification"],
+            outcome: "Secondary-resume-verified project with a linked GitHub repository; deployment status and usage metrics were not provided in the source.",
+            highlights: [
+                "Implemented OTP authentication, JWT sessions, and role-based access control.",
+                "Built approval-state management for multi-role leave and outpass workflows.",
+                "Added QR verification and cryptographic mechanisms for auditable workflow handling."
+            ],
+            status: "Completed / secondary-resume-listed",
+            featured: false,
+            repo: "https://github.com/AnanthaRam-GS/leave-outpass-system",
+            demo: "",
+            details: "Project details are summarized from the secondary resume; live deployment and user-count details were not provided in the source."
         },
         {
             title: "MediBot Orchestrator",
