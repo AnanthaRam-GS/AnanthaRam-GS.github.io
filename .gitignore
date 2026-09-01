@@ -1,2 +1,4 @@
 AnanthaRamGS_Resume copy.pdf
 AnanthaRamGS_Resume.pdf
+legacy/current-site/*.pdf
+!/AnanthaRamGS_Resume.pdf

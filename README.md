@@ -67,7 +67,7 @@ This repository is designed for direct GitHub Pages deployment from the reposito
 1. Commit changes to `main`.
 2. Push to `origin/main`.
 3. In GitHub, confirm Pages is configured to deploy from `main` and `/root`.
-4. Visit `https://AnanthaRam-GS.github.io/` after GitHub Pages finishes publishing.
+4. Visit `https://anantharam-gs.github.io/` after GitHub Pages finishes publishing.
 
 The `.nojekyll` file keeps GitHub Pages from applying Jekyll processing.
 

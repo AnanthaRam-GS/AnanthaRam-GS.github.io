@@ -54,12 +54,14 @@
         const target = document.querySelector("[data-focus-list]");
         if (!target) return;
         clearHydratedFallback(target);
-        (data.focus || []).forEach((item) => {
-            target.append(renderCard({
+        (data.focus || []).forEach((item, index) => {
+            const card = renderCard({
                 eyebrow: item.status,
                 title: item.title,
                 summary: item.summary
-            }));
+            });
+            card.style.setProperty("--card-index", index);
+            target.append(card);
         });
     };
 
@@ -67,12 +69,14 @@
         const target = document.querySelector("[data-skills-list]");
         if (!target) return;
         clearHydratedFallback(target);
-        (data.skills || []).forEach((group) => {
-            target.append(renderCard({
+        (data.skills || []).forEach((group, index) => {
+            const card = renderCard({
                 eyebrow: "Skill group",
                 title: group.group,
                 tags: group.items
-            }));
+            });
+            card.style.setProperty("--card-index", index);
+            target.append(card);
         });
     };
 
@@ -96,8 +100,9 @@
         const target = document.querySelector("[data-featured-projects]");
         if (!target) return;
         clearHydratedFallback(target);
-        (data.projects || []).filter((project) => project.featured).forEach((project) => {
+        (data.projects || []).filter((project) => project.featured).forEach((project, index) => {
             const article = renderProjectCard(project);
+            article.style.setProperty("--card-index", index);
             target.append(article);
         });
     };
@@ -209,27 +214,32 @@
         const target = document.querySelector("[data-research-list]");
         if (!target) return;
         (data.research || []).forEach((item) => {
-            target.append(renderCard({
+            const card = renderCard({
                 eyebrow: `${item.venue} · ${item.year}`,
                 title: item.title,
                 summary: `${item.summary} ${item.contribution ? item.contribution : ""}`,
                 notes: `${item.status ? `Status: ${item.status}. ` : ""}${item.notes || ""}`,
                 link: item.link,
                 linkText: "Open publication"
-            }));
+            });
+            card.classList.add("research-card");
+            target.append(card);
         });
     };
 
     const renderAchievements = () => {
         const target = document.querySelector("[data-achievements-list]");
         if (!target) return;
-        (data.achievements || []).forEach((item) => {
-            target.append(renderCard({
+        (data.achievements || []).forEach((item, index) => {
+            const card = renderCard({
                 eyebrow: item.year,
                 title: item.title,
                 summary: item.context,
                 notes: item.notes
-            }));
+            });
+            card.classList.add("achievement-card");
+            card.style.setProperty("--card-index", index);
+            target.append(card);
         });
     };
 
